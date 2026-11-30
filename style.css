@@ -744,3 +744,69 @@ a{color:var(--bb-caramel)}a:hover{color:var(--bb-caramel-dark)}
 .bb-sitemap-card span:nth-child(2){display:flex;flex-direction:column;min-width:0;gap:4px}.bb-sitemap-card strong{color:var(--bb-caramel-dark);font-size:1rem}.bb-sitemap-card small{color:var(--bb-muted);font-size:.79rem;line-height:1.35}.bb-sitemap-card>b{margin-left:auto;color:var(--bb-gold);font-size:1.35rem}
 .bb-sitemap-note{max-width:1000px;margin:24px auto 0;padding:24px;text-align:center;border-radius:16px;background:linear-gradient(120deg,#754526,#a96835);color:#fff8eb;border:1px solid #d8b873}.bb-sitemap-note strong{color:#f2d99f;font-family:Georgia,serif;font-size:1.3rem}.bb-sitemap-note p{color:#fff0dc!important}
 @media(max-width:600px){.bb-sitemap-grid{grid-template-columns:1fr;gap:11px}.bb-sitemap-card{padding:15px}#sitemap{padding:22px 12px 28px!important}}
+
+
+/* FINAL CSS CASCADE REPAIR
+   Keep all existing styles intact; this last layer resolves older
+   navy-specific selectors so the requested caramel/gold palette wins. */
+:root{
+  --bb-caramel:#a96835;
+  --bb-caramel-dark:#754526;
+  --bb-gold:#c79b45;
+  --bb-gold-light:#ead7ad;
+  --bb-white:#fffdf9;
+  --bb-cookie:#f4eadb;
+  --bb-cookie-light:#fbf6ee;
+  --bb-brown:#594331;
+  --bb-muted:#806c59;
+}
+html,body{background:var(--bb-cookie-light)!important;color:var(--bb-brown)!important}
+main.container{color:var(--bb-brown)!important}
+.page-section h1,.page-section h2,.page-section h3,.page-section h4,.page-section h5{color:var(--bb-caramel-dark)!important}
+.page-section p{color:var(--bb-muted)!important}
+header.bg-white{background:linear-gradient(105deg,#fffdf9,#f3e6d2)!important}
+header .brand-name,header .brand-name b,header .brand-copy small{color:var(--bb-caramel-dark)!important}
+header .brand-name b,header .brand-copy small{color:var(--bb-gold)!important}
+.brand-emblem{background:linear-gradient(145deg,#8c542e,#bd8244)!important;border-color:#d6b46f!important}
+.navbar,.navbar.bg-light,.navbar.navbar-light{background:linear-gradient(90deg,#754526,#9b6235 52%,#754526)!important}
+.navbar-nav .nav-link{color:#fffaf1!important}
+.navbar-nav .nav-link:hover,.navbar-nav .nav-link:focus,.navbar-nav .nav-link.active{background:var(--bb-gold)!important;color:#4d321e!important}
+.carousel,.carousel-inner,.carousel-item{border-color:#dfc89e!important}
+.carousel-caption{background:rgba(89,55,31,.78)!important;border-color:#d5b16b!important}
+.carousel-caption h1,.carousel-caption h2,.carousel-caption p{color:#fffaf2!important}
+.btn-danger,button.btn-danger,.text-danger{background:var(--bb-caramel)!important;border-color:var(--bb-caramel)!important;color:#fffdf9!important}
+.btn-danger:hover,button.btn-danger:hover{background:var(--bb-caramel-dark)!important;color:#fffdf9!important}
+.bakery-card,.feedback-section,.review-item,.modal-content{background:var(--bb-white)!important;border:1px solid #e8d8bf!important;color:var(--bb-brown)!important}
+.bakery-card h5,.review-header,.form-group label,.modal-title,.modal-content h1,.modal-content h2,.modal-content h3,.modal-content h4,.modal-content h5{color:var(--bb-caramel-dark)!important}
+.bakery-card p,.modal-content p,.modal-content .text-muted{color:var(--bb-muted)!important}
+.form-group input,.form-group textarea,.feedback-section input,.feedback-section textarea{background:#fffdf9!important;color:var(--bb-brown)!important;border-color:#dfc9a8!important}
+.modal-content .modal-header{background:var(--bb-caramel-dark)!important;color:#fffdf9!important}
+.modal-content .modal-header .modal-title{color:#fffdf9!important}
+.modal-content .alert-warning{background:#f4eadb!important;color:var(--bb-brown)!important;border-color:#e5d1aa!important}
+#merchandise{background:linear-gradient(145deg,#fffdf9 0%,#f5ecdf 52%,#fffaf1 100%)!important;border-color:#e6d7b8!important}
+#merchandise .bb-section-heading h2{color:var(--bb-caramel-dark)!important}
+#merchandise .bb-merch-card{background:#fffefa!important;border-color:#e7dcc7!important}
+#merchandise .bb-merch-card:hover{border-color:var(--bb-gold)!important}
+#merchandise .bb-merch-info h3{color:var(--bb-caramel-dark)!important}
+#merchandise .bb-merch-info p{color:var(--bb-muted)!important}
+#merchandise .bb-merch-info strong{background:#f5eddd!important;border-color:#e7d7b4!important;color:#896528!important}
+#merchandise .bb-collection-note{background:linear-gradient(115deg,#754526 0%,#9b6235 65%,#ad7745 100%)!important;border-color:#c7a765!important}
+#merchandise .bb-collection-note h3{color:#fffaf2!important}
+#merchandise .bb-collection-note p{color:#fff0d9!important}
+#merchandise .bb-collection-note .bb-kicker{color:#f1d79d!important}
+.bb-offer-card,.bb-offer-featured{background:linear-gradient(120deg,#754526,#a96835)!important;border-color:#d5b16b!important}
+.bb-offer-copy h3,.bb-offer-copy p{color:#fffaf2!important}
+.bb-offer-tag{color:#f1d79d!important}
+.bb-sitemap-card{color:var(--bb-brown)!important;background:#fffefa!important;border-color:#e7d8c0!important}
+.bb-sitemap-card strong{color:var(--bb-caramel-dark)!important}
+.bb-sitemap-card small{color:var(--bb-muted)!important}
+.bottom-ticker{background:linear-gradient(90deg,#c89b4a,#e2c27f,#c89b4a)!important;color:#55371f!important}
+.ticker-label,.ticker-text{color:#55371f!important}
+.site-footer{background:linear-gradient(125deg,#59371f,#754526 58%,#8c5730)!important;color:#fff6e8!important}
+.site-footer h5,.footer-brand strong{color:#f0d69d!important}
+.site-footer a:not(.footer-contact-link),.footer-about,.footer-contact,.footer-bottom{color:#f4e6d2!important}
+@media(max-width:767.98px){
+  .banner-img{height:250px!important}
+  .navbar-collapse{background:#754526!important;border-color:#d5b16b!important}
+  #merchandise .bb-merch-card img{height:205px!important}
+}
