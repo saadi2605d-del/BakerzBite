@@ -112,7 +112,7 @@ $(document).ready(function() {
 
         items.forEach(item => {
             const photosList = categoryPhotos[item.category] || categoryPhotos["Cakes"];
-            const safeImage = item.image || photosList[item.id % photosList.length];
+            const safeImage = photosList[item.id % photosList.length];
             const ingredientsText = item.ingredients || "Pure Butter, Unbleached Flour, Fresh Cream, Sugar";
 
             const cardHtml = `
