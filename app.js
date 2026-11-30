@@ -1,7 +1,7 @@
 $(document).ready(function() {
 
     // 1. BANDAH 1: BINA RELOAD PAGE BADALNA (SPA + Fade-Out & Fade-In)
-    $('.nav-link, .navbar-brand').click(function(e) {
+    $(document).on('click', '[data-target]', function(e) {
         let targetId = $(this).data('target');
         if (!targetId) return;
 
