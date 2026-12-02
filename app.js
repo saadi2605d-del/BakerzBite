@@ -24,9 +24,19 @@ $(document).ready(function() {
 
 
     // 2. BANDAH 1: VISITOR COUNTER
-    let visits = localStorage.getItem('bakerz_visits');
-    visits = visits ? parseInt(visits) + 1 : 1;
-    localStorage.setItem('bakerz_visits', visits);
+    // Read and update the visitor count safely without breaking the page
+    let visits = 1;
+    try {
+        const savedVisits = window.localStorage.getItem('bakerz_visits');
+        const parsedVisits = Number.parseInt(savedVisits, 10);
+        visits = Number.isSafeInteger(parsedVisits) && parsedVisits >= 0
+            ? parsedVisits + 1
+            : 1;
+        window.localStorage.setItem('bakerz_visits', String(visits));
+    } catch (error) {
+        // If browser storage is blocked or unavailable, keep the site working for this visit.
+        console.warn('Visitor count could not be saved in local storage:', error);
+    }
     $('#visitor-count').text(visits);
 
 
@@ -42,7 +52,7 @@ $(document).ready(function() {
         const timeStr = new Intl.DateTimeFormat("en-PK", {
             timeZone: tickerTimeZone, hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: true
         }).format(now);
-        $("#ticker-content").text(`📅 Date: ${dateStr}   |   🕒 Pakistan Time: ${timeStr}   |   📍 Location: ${userLocation}   |   Welcome to Bakerz Bite — Where smiles are served daily!`);
+        $("#ticker-content").text(`📅 Date: ${dateStr}   |   🕒 Pakistan Time: ${timeStr}   |   📍 Location: ${userLocation}`);
     }
 
     // Update immediately, then keep the clock live every second.
