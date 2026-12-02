@@ -42,7 +42,7 @@ $(document).ready(function() {
         const timeStr = new Intl.DateTimeFormat("en-PK", {
             timeZone: tickerTimeZone, hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: true
         }).format(now);
-        $("#ticker-content").text(`📅 Date: ${dateStr}   |   🕒 Pakistan Time: ${timeStr}   |   📍 Location: ${userLocation}   |   Welcome to Bakerz Bite — Where smiles are served daily!`);
+        $("#ticker-content").text(`📅 Date: ${dateStr}   |   🕒 Pakistan Time: ${timeStr}   |   📍 Location: ${userLocation}`);
     }
 
     // Update immediately, then keep the clock live every second.
