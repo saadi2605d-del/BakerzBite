@@ -1,0 +1,30 @@
+{\rtf1\ansi\deff0{\fonttbl{\f0 Calibri;}}\fs24\b Bakerz Bite — Project ReadMe\b0\par
+\par
+\b Project Description\b0\par
+Bakerz Bite is a responsive front-end bakery storefront. It lets visitors explore bakery products, filter product categories, view product details, read About Us and FAQ content, find contact information and submit feedback.\par
+\par
+\b Main Files\b0\par
+index.html — Main website structure and content.\par
+style.css — Custom styling and responsive layout.\par
+app.js — Navigation, product loading, filtering, modal, ticker and feedback interactions.\par
+data.json — Product catalogue data.\par
+assets/ — Supporting libraries and assets.\par
+images/ — Project image assets.\par
+\par
+\b Technologies\b0\par
+HTML5, CSS3, Bootstrap, JavaScript, jQuery, JSON, Local Storage and GitHub.\par
+\par
+\b How to Run\b0\par
+1. Open the project folder in Visual Studio Code.\par
+2. Install the Live Server extension.\par
+3. Right-click index.html and choose Open with Live Server.\par
+4. Browse the website in Chrome, Edge or Firefox.\par
+\par
+Alternatively, run python -m http.server 8000 in the project directory and open http://localhost:8000.\par
+\par
+\b Important Note\b0\par
+Run the project through a local HTTP server so that data.json can load correctly. Online ordering, payment processing and backend database storage are not included in this front-end version.\par
+\par
+\b Repository\b0\par
+https://github.com/saadi2605d-del/BakerzBite\par
+}
