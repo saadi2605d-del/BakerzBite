@@ -1,9 +1,19 @@
-# Bakerz Bite — Banda 1–4 Responsibilities
+# Bakerz Bite — Team Members and Banda 1–4 Responsibilities
 
-This file summarizes the team-role breakdown provided for the project. Match each role to the actual final implementation and your instructor's specification before submission.
+## Project Team Members
+
+| Sr. No. | Team Member | Assigned Role |
+|---:|---|---|
+| 1 | Muhammad Saadi | Banda 1 |
+| 2 | Abdul Ghani | Banda 2 |
+| 3 | Abdul Rafay | Banda 3 |
+| 4 | Mudassir Naveed | Banda 4 |
 
 ## Banda 1 — JavaScript and main functionality
-Typical responsibilities described for this role:
+
+**Assigned to: Muhammad Saadi**
+
+Responsibilities:
 - Single-page style navigation: switch between content sections without a full page reload.
 - Visitor counter near the website logo.
 - Date, time, and location ticker.
@@ -18,7 +28,10 @@ Implementation notes:
 - Product ingredients should be verified; the observed product data does not provide individual ingredient lists.
 
 ## Banda 2 — Website styling and visual presentation
-Typical responsibilities:
+
+**Assigned to: Abdul Ghani**
+
+Responsibilities:
 - Improve the overall visual theme without breaking existing functionality.
 - Maintain consistent colours, typography, spacing, cards, navigation, footer, and section styling.
 - Make the layout usable on mobile, tablet, and desktop.
@@ -27,7 +40,10 @@ Typical responsibilities:
 Primary file: `style.css`.
 
 ## Banda 3 — Product catalogue and product presentation
-Typical responsibilities:
+
+**Assigned to: Abdul Rafay**
+
+Responsibilities:
 - Maintain product categories and catalogue records.
 - Ensure product names, descriptions, prices, and images correspond correctly.
 - Check category filtering and product detail presentation.
@@ -36,13 +52,17 @@ Typical responsibilities:
 Primary data file: `data.json`, with product rendering in `app.js`.
 
 ## Banda 4 — Content and documentation
-Typical responsibilities:
+
+**Assigned to: Mudassir Naveed**
+
+Responsibilities:
 - Prepare clear About Us, FAQ, and Contact content.
 - Organize project documentation and explain how to run the website.
 - Prepare a project report and a demo walkthrough/script where required.
 - Ensure contact details and claims are verified before public release.
 
 ## Team-wide quality checks
+
 - Preserve each member's work when integrating changes.
 - Check all navigation and interactive controls.
 - Verify product/image matching.
