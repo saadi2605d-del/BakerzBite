@@ -224,3 +224,83 @@ $(document).ready(function() {
     });
 
 });
+
+
+document.addEventListener("DOMContentLoaded", () => {
+    const stars = document.querySelectorAll("#star-container .star");
+    const ratingInput = document.getElementById("rating-value");
+    const feedbackForm = document.getElementById("feedback-form");
+    const reviewsList = document.getElementById("reviews-list");
+
+    // 1. Star Rating Selection Logic
+    stars.forEach((star) => {
+        star.addEventListener("click", () => {
+            const val = parseInt(star.getAttribute("data-value"));
+            ratingInput.value = val;
+
+            // Highlight selected stars
+            stars.forEach((s) => {
+                s.style.color = parseInt(s.getAttribute("data-value")) <= val ? "#f5b301" : "#ccc";
+            });
+        });
+    });
+
+    // 2. Load Existing Reviews from localStorage on Page Load
+    function loadReviews() {
+        const savedReviews = JSON.parse(localStorage.getItem("bakerzReviews")) || [];
+        
+        savedReviews.forEach((review) => {
+            appendReviewToDOM(review);
+        });
+    }
+
+    // Helper function to create the review HTML element
+    function appendReviewToDOM(review) {
+        const starIcons = "★".repeat(review.rating) + "☆".repeat(5 - review.rating);
+        
+        const reviewDiv = document.createElement("div");
+        reviewDiv.classList.add("review-item");
+        reviewDiv.innerHTML = `
+            <div class="review-header">
+                <span>${review.name}</span>
+                <span class="review-stars" style="color: #f5b301;">${starIcons}</span>
+            </div>
+            <p style="margin:0; font-size:14px; color:#555;">${review.feedback}</p>
+        `;
+        
+        // Adds the newest review to the top of the list
+        reviewsList.prepend(reviewDiv);
+    }
+
+    // 3. Handle Form Submission & Save to localStorage
+    feedbackForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById("customer-name").value.trim();
+        const rating = parseInt(ratingInput.value);
+        const feedback = document.getElementById("customer-review").value.trim();
+
+        if (rating === 0) {
+            alert("Please select a star rating before submitting!");
+            return;
+        }
+
+        const newReview = { name, rating, feedback };
+
+        // Get existing array, push new review, and save back to localStorage
+        const existingReviews = JSON.parse(localStorage.getItem("bakerzReviews")) || [];
+        existingReviews.push(newReview);
+        localStorage.setItem("bakerzReviews", JSON.stringify(existingReviews));
+
+        // Update UI immediately
+        appendReviewToDOM(newReview);
+
+        // Reset form and stars
+        feedbackForm.reset();
+        ratingInput.value = 0;
+        stars.forEach((s) => (s.style.color = "#ccc"));
+    });
+
+    // Initialize saved reviews
+    loadReviews();
+});
