@@ -864,3 +864,164 @@ header .brand-name b,header .brand-copy small{color:var(--bb-gold)!important}
   border:3px solid #dfbd78!important;
   box-shadow:0 8px 22px rgba(55,32,18,.24);
 }
+
+
+/* =========================================================
+   FINAL DESIGN REFINEMENT — warm patisserie / caramel & gold
+   Restrained polish: clearer hierarchy, softer surfaces,
+   consistent spacing and responsive details.
+   ========================================================= */
+:root{
+  --bb-espresso:#56351f;
+  --bb-cocoa:#754526;
+  --bb-caramel:#a96835;
+  --bb-honey:#c79b45;
+  --bb-cream:#fffdf8;
+  --bb-cookie:#f6eee2;
+  --bb-line:#e8dac4;
+}
+body{
+  font-family:"Segoe UI",Arial,sans-serif;
+  background:
+    radial-gradient(circle at 90% 8%,rgba(199,155,69,.075),transparent 24%),
+    linear-gradient(180deg,#fffdf9 0%,#f8f1e7 100%)!important;
+}
+main.container{max-width:1160px}
+.page-section:not(#home){
+  animation:bb-section-in .32s ease both;
+}
+@keyframes bb-section-in{
+  from{opacity:.35;transform:translateY(7px)}
+  to{opacity:1;transform:translateY(0)}
+}
+header.bg-white{
+  padding-top:13px!important;padding-bottom:13px!important;
+  background:rgba(255,253,248,.97)!important;
+}
+.brand-emblem{
+  width:54px;height:54px;border-radius:15px!important;
+  box-shadow:0 5px 13px rgba(86,53,31,.13)!important;
+}
+.brand-name{font-family:Georgia,serif!important;letter-spacing:-.035em}
+.brand-copy small{letter-spacing:.15em!important;font-weight:700}
+.visitor-panel{border-radius:12px!important;padding:8px 13px!important}
+.navbar{padding-top:9px!important;padding-bottom:9px!important}
+.navbar-nav{gap:4px}
+.navbar-nav .nav-link{
+  font-size:.91rem;letter-spacing:.01em;
+  padding:.62rem .78rem!important;
+}
+.page-section h1,.page-section h2,.page-section h3{
+  font-family:Georgia,"Times New Roman",serif;
+  letter-spacing:-.025em;
+}
+#heroBanner{margin-bottom:2.3rem!important}
+#heroBanner .carousel-item:after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(0deg,rgba(48,29,17,.36),transparent 65%);
+  pointer-events:none;
+}
+#heroBanner .carousel-caption{z-index:2}
+.carousel-caption h1,.carousel-caption h2{
+  text-shadow:0 2px 9px rgba(0,0,0,.24);
+}
+.home-intro{
+  padding:clamp(25px,4vw,46px)!important;
+  border-radius:22px!important;
+  box-shadow:0 12px 30px rgba(86,53,31,.055)!important;
+}
+.home-intro-copy{max-width:680px;line-height:1.8}
+.home-highlights{gap:13px!important;margin-top:25px!important}
+.home-highlight{
+  border-radius:15px!important;padding:18px 12px!important;
+  box-shadow:0 5px 15px rgba(86,53,31,.045)!important;
+}
+.home-highlight>span{display:block;font-size:1.7rem;margin-bottom:7px}
+.home-highlight strong{display:block;font-size:.94rem}
+.home-highlight small{display:block;margin-top:4px;line-height:1.4}
+.home-featured{margin-top:3.4rem!important}
+.home-featured h2{font-size:clamp(1.5rem,3vw,2.15rem)}
+.home-outline-btn{
+  border:1px solid #c79b45!important;color:#754526!important;
+  background:#fffdf8!important;border-radius:30px!important;
+  padding:9px 17px!important;font-weight:700;
+}
+.home-outline-btn:hover{background:#f1e4cf!important}
+.home-bake-card{
+  height:100%;border-radius:16px!important;overflow:hidden;
+  box-shadow:0 7px 20px rgba(86,53,31,.07)!important;
+}
+.home-bake-card img{width:100%;height:190px;object-fit:cover;display:block}
+.home-bake-card .p-3{padding:18px!important}
+.home-bake-card h3{font-size:1.25rem!important}
+.home-baking-note{border-radius:20px!important;overflow:hidden}
+.home-baking-photo{width:100%;max-height:285px;object-fit:cover;border-radius:15px!important}
+.bb-section-heading{max-width:760px;margin-left:auto;margin-right:auto}
+.bb-section-heading .bb-kicker,.home-eyebrow{
+  letter-spacing:.15em;font-size:.7rem;font-weight:800;
+}
+#products>h2{font-family:Georgia,serif;font-size:clamp(1.7rem,3vw,2.2rem)}
+.filter-container{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin:24px auto 28px}
+.filter-btn{font-weight:650!important;transition:all .2s ease}
+#products-container{align-items:stretch}
+.bakery-card{height:100%;border-radius:16px!important;overflow:hidden}
+.bakery-card img{width:100%;object-fit:cover}
+.bakery-card .btn,.bakery-card button{border-radius:8px!important}
+#about .row.align-items-center img{
+  width:100%;height:360px;object-fit:cover;
+  border:5px solid #fffdf8;box-shadow:0 12px 28px rgba(86,53,31,.13)!important;
+}
+#about .row.align-items-center p{line-height:1.85}
+#about .row.g-3>div>div{
+  background:linear-gradient(145deg,#fffdf9,#f5ecdf);
+  border:1px solid var(--bb-line)!important;
+  border-radius:15px!important;
+  box-shadow:0 6px 17px rgba(86,53,31,.045);
+}
+#about .row.g-3 h4{font-family:Georgia,serif}
+.accordion-item{
+  overflow:hidden;border:1px solid var(--bb-line)!important;
+  border-radius:12px!important;margin-bottom:11px;
+  background:#fffdf9!important;
+}
+.accordion-button{
+  color:#754526!important;background:#fffdf9!important;
+  font-weight:700;box-shadow:none!important;
+}
+.accordion-button:not(.collapsed){
+  color:#754526!important;background:#f3e7d4!important;
+}
+.accordion-body{color:#715d49;line-height:1.7}
+#contact .row.g-3>div>div{
+  background:linear-gradient(145deg,#fffdf9,#f5ecdf);
+  border-color:var(--bb-line)!important;border-radius:14px!important;
+}
+.feedback-section{padding:clamp(18px,3vw,30px)!important;border-radius:18px!important}
+.reviews-list{margin-top:22px}
+.site-footer{padding-top:42px!important}
+.footer-main{padding-bottom:30px!important}
+.footer-bottom{border-top:1px solid rgba(231,207,157,.22)!important;padding:17px 0!important}
+.bottom-ticker{min-height:42px}
+@media(max-width:767.98px){
+  main.container{margin-top:16px!important}
+  #heroBanner{border-radius:14px!important}
+  #heroBanner .carousel-caption{left:9%;right:9%;bottom:13px}
+  #heroBanner .carousel-caption h1,#heroBanner .carousel-caption h2{font-size:1.1rem}
+  #heroBanner .carousel-caption p{font-size:.76rem;line-height:1.35}
+  .home-intro{margin-top:1.7rem!important;margin-bottom:2rem!important}
+  .home-highlights{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .home-bake-card img{height:165px}
+  #about .row.align-items-center img{height:260px}
+  .visitor-panel{gap:7px}
+}
+@media(max-width:420px){
+  .brand-emblem{width:44px;height:44px;margin-right:9px!important}
+  .brand-name{font-size:1.18rem!important}
+  .brand-copy small{font-size:.42rem!important;letter-spacing:.09em!important}
+  .visitor-copy small{font-size:.55rem}
+  .visitor-copy strong{font-size:1rem}
+  .home-highlight{padding:14px 8px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .page-section:not(#home){animation:none}
+}
